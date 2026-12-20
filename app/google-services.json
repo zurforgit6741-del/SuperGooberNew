@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "799997549540",
+    "project_id": "supergoobernew",
+    "storage_bucket": "supergoobernew.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799997549540:android:92b73e4e2e5fb000e745f1",
+        "android_client_info": {
+          "package_name": "com.example.supergoober"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoOmtyhHImSzeo2uQrDFQ8praFpUqWfBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
