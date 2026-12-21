@@ -8,6 +8,7 @@
     android:background="#5C94FC"
     tools:context=".MenuActivity">
 
+
     <TextView
         android:id="@+id/tvWelcome"
         android:layout_width="wrap_content"
@@ -78,7 +79,7 @@
                 android:background="@android:drawable/btn_dropdown"
                 android:padding="8dp" />
 
-            <com.google.android.material.button.MaterialButton
+            <Button
                 android:id="@+id/btnPlayGame"
                 android:layout_width="match_parent"
                 android:layout_height="52dp"
@@ -90,7 +91,7 @@
                 app:backgroundTint="#E52521"
                 app:cornerRadius="8dp" />
 
-            <com.google.android.material.button.MaterialButton
+            <Button
                 android:id="@+id/btnSettings"
                 android:layout_width="match_parent"
                 android:layout_height="52dp"
@@ -100,9 +101,9 @@
                 android:textSize="16sp"
                 android:textStyle="bold"
                 app:backgroundTint="#00A2E8"
-                app:cornerRadius="8dp" />
+                app:cornerRadius="8dp"/>
 
-            <com.google.android.material.button.MaterialButton
+            <Button
                 android:id="@+id/btnLogout"
                 android:layout_width="match_parent"
                 android:layout_height="52dp"

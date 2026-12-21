@@ -28,7 +28,7 @@ public class MenuActivity extends AppCompatActivity {
     private Button btnPlayGame;
     private Button btnSettings;
     private Button btnLogout;
-
+    //private Button btnIntentCheck;
     private String[] levelOptions = {
             "Level 1",
             "Level 2",
@@ -81,7 +81,16 @@ public class MenuActivity extends AppCompatActivity {
             public void onClick(View v) {
                 int selectedLevel = spLevels.getSelectedItemPosition();
                 int levelNumber = selectedLevel + 1;
-                Toast.makeText(MenuActivity.this, "Level " + levelNumber + " is under construction!", Toast.LENGTH_SHORT).show();
+                if (levelNumber == 1)
+                {
+                            Intent intent = new Intent(MenuActivity.this, LevelOneActivity.class);
+                            startActivity(intent);
+                }
+                else
+                {
+                    Toast.makeText(MenuActivity.this, "Level " + levelNumber + " is under construction!", Toast.LENGTH_SHORT).show();
+                }
+
             }
         });
 
@@ -92,6 +101,7 @@ public class MenuActivity extends AppCompatActivity {
                 startActivity(intent);
             }
         });
+
 
         btnLogout.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -104,12 +114,14 @@ public class MenuActivity extends AppCompatActivity {
                 finish();
             }
         });
+
     }
+
 
     @Override
     protected void onResume() {
         super.onResume();
-        //applyBackgroundPicture();
+        applyBackgroundPicture();
     }
 
     private void applyBackgroundPicture() {
